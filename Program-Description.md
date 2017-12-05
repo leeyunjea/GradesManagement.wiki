@@ -4,9 +4,13 @@
 
 인증자는 yjlee 로 ROLE_ADMIN을 주었다.
 
- controller - HomeController : 경로가 /인 페이지를 처리하는 컨트롤러이다.
-            - LoginController : 경로가 /login인 페이지를 처리하는 컨트롤라로 error가 있을시 eroor도 처리한다.
-            - OfferController : Offer객체를 이용하는 모든 페이지를 처리한다. 직접 처리하지 않고 OfferService객체에 위임한다.
+패스워드는 yjlee이다.
+ 
+  controller 
+             - HomeController : 경로가 /인 페이지를 처리하는 컨트롤러이다.
+
+             - LoginController : 경로가 /login인 페이지를 처리하는 컨트롤라로 error가 있을시 eroor도 처리한다.
+             - OfferController : Offer객체를 이용하는 모든 페이지를 처리한다. 직접 처리하지 않고 OfferService객체에 위임한다.
 
         dao - OfferDAO : MySQL과 연결하여 query문을 전달하고 결과를 받아오는 모든 처리를 한다.
         
